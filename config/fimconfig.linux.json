@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "stateDirectory": "/var/lib/fim",
+  "periodicScanSeconds": 300,
+  "debounceMilliseconds": 750,
+  "maxHashRetries": 4,
+  "hashRetryDelayMilliseconds": 200,
+  "maxFileSizeBytes": 0,
+  "detectMetadataChanges": true,
+  "followSymbolicLinks": false,
+  "globalExcludes": ["**/*.swp", "**/*.tmp", "**/*~"],
+  "targets": [
+    {
+      "path": "/etc/hosts",
+      "includeSubdirectories": false,
+      "includes": ["hosts"],
+      "excludes": []
+    },
+    {
+      "path": "/etc/passwd",
+      "includeSubdirectories": false,
+      "includes": ["passwd"],
+      "excludes": []
+    },
+    {
+      "path": "/etc/group",
+      "includeSubdirectories": false,
+      "includes": ["group"],
+      "excludes": []
+    },
+    {
+      "path": "/etc/ssh",
+      "includeSubdirectories": true,
+      "includes": ["**/*"],
+      "excludes": ["**/*.dpkg-*", "**/*.rpmnew", "**/*.rpmsave"]
+    }
+  ]
+}

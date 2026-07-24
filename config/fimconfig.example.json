@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "stateDirectory": ".fim",
+  "periodicScanSeconds": 300,
+  "debounceMilliseconds": 750,
+  "maxHashRetries": 3,
+  "hashRetryDelayMilliseconds": 150,
+  "maxFileSizeBytes": 0,
+  "detectMetadataChanges": true,
+  "followSymbolicLinks": false,
+  "globalExcludes": [
+    "**/.git/**",
+    "**/bin/**",
+    "**/obj/**",
+    "**/*.tmp",
+    "**/~*"
+  ],
+  "targets": [
+    {
+      "path": "./monitored",
+      "includeSubdirectories": true,
+      "includes": ["**/*"],
+      "excludes": ["**/*.log"]
+    },
+    {
+      "path": "./important.conf",
+      "includeSubdirectories": false,
+      "includes": ["important.conf"],
+      "excludes": []
+    }
+  ]
+}

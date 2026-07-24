@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "stateDirectory": "%ProgramData%\\FileIntegrityMonitor\\state",
+  "periodicScanSeconds": 300,
+  "debounceMilliseconds": 750,
+  "maxHashRetries": 4,
+  "hashRetryDelayMilliseconds": 200,
+  "maxFileSizeBytes": 0,
+  "detectMetadataChanges": true,
+  "followSymbolicLinks": false,
+  "globalExcludes": ["**/*.tmp", "**/~*"],
+  "targets": [
+    {
+      "path": "%WINDIR%\\System32\\drivers\\etc",
+      "includeSubdirectories": false,
+      "includes": ["hosts", "services", "protocol", "networks"],
+      "excludes": []
+    },
+    {
+      "path": "%ProgramData%\\ssh",
+      "includeSubdirectories": true,
+      "includes": ["**/*"],
+      "excludes": ["**/*.log"]
+    }
+  ]
+}

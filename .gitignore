@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+.vs/
+.idea/
+.fim/
+fimconfig.json
+publish/
+*.user
+*.suo
